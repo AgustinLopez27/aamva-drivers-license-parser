@@ -1,0 +1,26 @@
+{
+  "name": "aamva-drivers-license-parser",
+  "version": "0.1.0",
+  "description": "Parse the text decoded from the PDF417 barcode on US and Canadian driver licenses and ID cards into named fields with ISO dates.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "aamva": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "aamva",
+    "driver-license",
+    "pdf417",
+    "id-verification",
+    "barcode",
+    "kyc",
+    "document-verification"
+  ],
+  "license": "MIT"
+}
